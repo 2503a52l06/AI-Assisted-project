@@ -1,0 +1,20 @@
+In this project, the social media links serve a few purposes:
+
+Brand Presence:
+
+The social media icons (Facebook, Twitter, Instagram) in the header provide ways for users to:
+Connect with the app's social media presence
+Share their experience with the task management app
+Stay updated with new features and updates
+UI/UX Design Elements:
+
+They contribute to the modern look of the application
+Provide familiar social connection points
+Feature interactive hover effects (scale animation and glow)
+Match the app's gradient blue theme
+Marketing Integration:
+
+Allow users to:
+Share their productivity journey
+Connect with other users of the app
+Follow updates and announcements
